@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pursell Photography — Vancouver Wedding Photographers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:    #fcfaf7; 
+  --bg2:   #f4f1ed; 
+  --card:  #ffffff;
+  --gold:  #a6854d; 
+  --dark:  #1a1714; 
+  --text:  #3a3530; 
+  --muted: #857f79;
+  --bdr:   rgba(166,133,77, 0.15);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.6;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:25px 50px;display:flex;align-items:center;justify-content:space-between;transition: all 0.4s}
+nav.sc{background:rgba(252,250,247, 0.95);backdrop-filter:blur(10px);padding:15px 50px;box-shadow:0 1px 10px rgba(0,0,0,0.05)}
+.logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--dark);text-decoration:none}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{color:var(--dark);text-decoration:none;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;font-weight:500}
+.nav-links a:hover{color:var(--gold)}
+.nav-btn{background:var(--dark);color:#fff;padding:12px 25px;text-decoration:none;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;transition:0.3s}
+.nav-btn:hover{background:var(--gold)}
+
+/* HERO */
+.hero{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 20px}
+.hero-tag{font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-weight:500}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,8vw,85px);font-weight:400;line-height:1.1;color:var(--dark);max-width:1100px}
+.hero-h1 em{font-style:italic;color:var(--gold)}
+.hero-p{margin-top:25px;max-width:600px;font-size:17px;color:var(--text);font-weight:300}
+.btn-main{margin-top:40px;display:inline-block;background:var(--dark);color:#fff;padding:18px 45px;text-decoration:none;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;transition:0.3s}
+.btn-main:hover{background:var(--gold);transform:translateY(-2px)}
+
+/* STATS */
+.stats{background:var(--dark);display:flex;justify-content:center;gap:80px;padding:60px 20px}
+.stat{text-align:center}
+.stat-n{font-family:'Cormorant Garamond',serif;font-size:50px;color:var(--gold);line-height:1}
+.stat-l{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:10px}
+
+/* GRID SECTIONS */
+.section{padding:100px 50px;max-width:1200px;margin:0 auto}
+.h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,5vw,56px);color:var(--dark);margin-bottom:30px;line-height:1.2}
+.h2 em{font-style:italic;color:var(--gold)}
+
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:30px;margin-top:50px}
+.fcard{background:var(--card);padding:40px;border:1px solid var(--bdr);transition:0.3s}
+.fcard:hover{box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-color: var(--gold)}
+.fnum{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--gold);margin-bottom:15px}
+.fname{font-size:20px;margin-bottom:10px;color:var(--dark);font-family:'Cormorant Garamond',serif;font-weight:600}
+.fdesc{font-size:15px;color:var(--text);font-weight:300}
+
+/* PRICING */
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.pcard{padding:50px;border:1px solid var(--bdr);background:#fff}
+.pcard.dark{background:var(--dark);color:#fff;border:none}
+.pcard.dark .pdesc{color:rgba(255,255,255,0.6)}
+.price-val{font-family:'Cormorant Garamond',serif;font-size:42px;color:var(--gold);margin:15px 0}
+
+/* TESTIMONIAL */
+.quote-box{background:var(--bg2);padding:80px 50px;text-align:center;margin:80px 0}
+.quote-text{font-family:'Cormorant Garamond',serif;font-size:28px;font-style:italic;color:var(--dark);max-width:800px;margin:0 auto}
+
+footer{background:var(--dark);color:#fff;padding:80px 50px;text-align:center}
+.fcopy{font-size:11px;color:rgba(255,255,255,0.3);margin-top:40px;letter-spacing:1px}
+
+@media(max-width:768px){
+    nav{padding:15px 20px} .nav-links{display:none}
+    .pgrid{grid-template-columns:1fr}
+    .hero-h1{font-size:40px}
+    .section{padding:60px 20px}
+    .stats{flex-direction:column;gap:40px}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="logo" href="#">Pursell <span>Photography</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+  <a class="nav-btn" href="#contact">Contact Us</a>
+</nav>
+
+<section class="hero">
+  <p class="hero-tag">Vancouver Wedding Photographers</p>
+  <h1 class="hero-h1">Real Moments and <em>Epic Light.</em></h1>
+  <p class="hero-p">Bold wedding photography with 17+ years and over 500+ weddings of experience. Ranked #1 Fearless Wedding Photographer in Canada.</p>
+  <a href="#contact" class="btn-main">Check Availability</a>
+</section>
+
+<div class="stats">
+  <div class="stat"><div class="stat-n">17+</div><div class="stat-l">Years Experience</div></div>
+  <div class="stat"><div class="stat-n">500+</div><div class="stat-l">Weddings</div></div>
+  <div class="stat"><div class="stat-n">#1</div><div class="stat-l">Rank in Canada</div></div>
+</div>
+
+<section class="section" id="about">
+    <h2 class="h2">Meet Will & <em>Lauren.</em></h2>
+    <p style="max-width:700px; font-size:18px; font-weight:300;">
+        We are a husband-and-wife photography team based in Vancouver. We believe wedding photos should capture genuine emotions, not staged poses. Our style blends candid documentary storytelling with dramatic, cinematic lighting.
+    </p>
+</section>
+
+<section class="section" style="background:var(--bg2); max-width:100%">
+  <div style="max-width:1200px; margin:0 auto">
+    <h2 class="h2">The <em>Experience.</em></h2>
+    <div class="fgrid">
+        <div class="fcard">
+            <div class="fnum">01</div>
+            <h3 class="fname">Award-Winning</h3>
+            <p class="fdesc">Recognized among the Top 50 wedding photographers worldwide by Fearless Photographers.</p>
+        </div>
+        <div class="fcard">
+            <div class="fnum">02</div>
+            <h3 class="fname">Any Light</h3>
+            <p class="fdesc">Rainy days, dark ballrooms, or night portraits — we create perfect light where there is none.</p>
+        </div>
+        <div class="fcard">
+            <div class="fnum">03</div>
+            <h3 class="fname">Candid Style</h3>
+            <p class="fdesc">No modeling experience required. Just be yourselves, and we’ll capture the magic as it happens.</p>
+        </div>
+    </div>
+  </div>
+</section>
+
+<div class="quote-box">
+    <p class="quote-text">"Will is adept at using lighting to great effect. The photos capture us at our best and double as works of art."</p>
+    <p style="margin-top:20px; font-size:12px; letter-spacing:2px; color:var(--gold)">— R+T, REVIEWS</p>
+</div>
+
+<section class="section" id="pricing">
+    <h2 class="h2" style="text-align:center">Packages & <em>Pricing.</em></h2>
+    <div class="pgrid">
+        <div class="pcard">
+            <h3 class="fname">Full-Day Weddings</h3>
+            <p class="price-val">from $4500</p>
+            <p class="fdesc">Full day coverage by two photographers (Will & Lauren), professional editing, and an online gallery.</p>
+        </div>
+        <div class="pcard dark">
+            <h3 class="fname" style="color:var(--gold)">Elopements</h3>
+            <p class="price-val">$800+</p>
+            <p class="pdesc">Intimate ceremonies and portrait sessions. Custom location planning and flexible scheduling.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <a class="logo" href="#" style="color:#fff">Pursell <span>Photography</span></a>
+    <p class="fcopy">© 2026 PURSELL PHOTOGRAPHY. VANCOUVER, BC. DOCUMENTING REAL EMOTIONS.</p>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('sc',window.scrollY>50));
+</script>
+
+</body>
+</html>
